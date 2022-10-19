@@ -1,7 +1,21 @@
 # Pintendre
 
 ```
-11  sudo apt-get install ddclient libjson-any-perl
+cat /etc/os-release
+PRETTY_NAME="Raspbian GNU/Linux 10 (buster)"
+NAME="Raspbian GNU/Linux"
+VERSION_ID="10"
+VERSION="10 (buster)"
+VERSION_CODENAME=buster
+ID=raspbian
+ID_LIKE=debian
+HOME_URL="http://www.raspbian.org/"
+SUPPORT_URL="http://www.raspbian.org/RaspbianForums"
+BUG_REPORT_URL="http://www.raspbian.org/RaspbianBugs"
+```
+
+```
+   11  sudo apt-get install ddclient libjson-any-perl
    12  ddclient
    13  wget https://files.pimylifeup.com/portforwarding/ddclient-3.9.0.tar.gz
    14  tar -zxvf ddclient-3.9.0.tar.gz
