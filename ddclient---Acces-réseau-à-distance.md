@@ -1,6 +1,18 @@
 # Chalet
 Image: 2021-01-11-raspios-buster-armhf-lite
+update password
+
+In `raspi-config`:
+* System/Wireless LAN : provide SSID and PWD
+* Interface Options/SSH: enable
+* Localisation Options/Timezone: pick Montreal
+
+Then follow steps in 
 * Ref: https://pimylifeup.com/raspberry-pi-port-forwarding/
+
+Install procedure will ask for DynDns provider and credentials
+Do not pick interface (or remove it from config afterwards)
+
 Problem shown in log:
 ```
 /var/log/syslog:Oct 19 04:10:10 chalet ddclient[1517]: FATAL:    Error loading the Perl module IO::Socket::SSL needed for SSL connect.
