@@ -1,3 +1,11 @@
+# Chalet (prise 2)
+```
+sudo apt-get update --allow-releaseinfo-change
+```
+
+# Villa
+* Use device made for chalet
+
 # Chalet
 Image: 2021-01-11-raspios-buster-armhf-lite
 update password
