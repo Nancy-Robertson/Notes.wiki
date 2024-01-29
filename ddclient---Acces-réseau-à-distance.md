@@ -5,7 +5,11 @@ Replace the module used to read the temperature by the w1 one in
 https://raspberrypi-guide.github.io/electronics/temperature-monitoring
 
 To add Wifi for chalet:
-`sudo raspi-config`
+```
+sudo iwlist wlan0 scanning | grep ESSID
+
+sudo raspi-config
+```
 
 Check entry in `/etc/wpa_supplicant/wpa_supplicant.conf`
 
