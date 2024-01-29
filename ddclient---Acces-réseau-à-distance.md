@@ -1,6 +1,12 @@
 # Chalet (prise 2)
+Accept the name change of the release:
 ```
 sudo apt-get update --allow-releaseinfo-change
+```
+
+Check the list of installed services
+```
+sudo service --status-all
 ```
 
 # Villa
