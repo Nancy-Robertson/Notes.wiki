@@ -1,4 +1,16 @@
 # Chalet (prise 2)
+Starting for already working image on pi zero made as temp-piscine, not sure which one it was.
+
+Replace the module used to read the temperature by the w1 one in 
+https://raspberrypi-guide.github.io/electronics/temperature-monitoring
+
+To add Wifi for chalet:
+`sudo raspi-config`
+
+Check entry in `/etc/wpa_supplicant/wpa_supplicant.conf`
+
+Follow the instructions from: https://pimylifeup.com/raspberry-pi-port-forwarding/
+When the package fails to install, accepting the repo name change done with:
 Accept the name change of the release:
 ```
 sudo apt-get update --allow-releaseinfo-change
@@ -7,6 +19,11 @@ sudo apt-get update --allow-releaseinfo-change
 Check the list of installed services
 ```
 sudo service --status-all
+```
+
+To see temperature:
+```
+cat /sys/bus/w1/devices/28-3ce1e380eb95/w1_slave
 ```
 
 # Villa
