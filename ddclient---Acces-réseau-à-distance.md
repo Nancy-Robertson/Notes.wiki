@@ -21,6 +21,8 @@ Check the list of installed services
 sudo service --status-all
 ```
 
+Map ssh port to IP 192.168.1.131 in firewall
+
 To see temperature:
 ```
 cat /sys/bus/w1/devices/28-3ce1e380eb95/w1_slave
