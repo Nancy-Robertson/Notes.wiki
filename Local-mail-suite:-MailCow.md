@@ -1,0 +1,1 @@
+https://docs.mailcow.email/
