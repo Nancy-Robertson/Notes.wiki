@@ -15,3 +15,6 @@ https://imapsync.lamiral.info/
 https://kevin.deldycke.com/2012/gmail-backup-mbsync
 
 Collection of experiences with self-hosting mail systems : https://www.reddit.com/r/selfhosted/comments/t76q5u/selhosted_mailservers_mailcow_mailinabox_mailu/
+
+Cookbook and review of Mailcow:
+https://brianroyce.com/mailcow-is-awesome-especially-the-dockerized-install/
