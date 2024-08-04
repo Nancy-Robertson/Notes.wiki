@@ -5,3 +5,5 @@ On Debian, disable default web server
 sudo systemctl disable apache2 && sudo systemctl stop apache2
 ```
 https://contabo.com/blog/how-to-setup-your-own-mailserver-with-mailcow/
+
+https://www.reddit.com/r/archlinux/comments/9wrpsj/recommendations_for_background_imap_sync/
