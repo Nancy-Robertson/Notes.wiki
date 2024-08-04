@@ -9,3 +9,5 @@ https://contabo.com/blog/how-to-setup-your-own-mailserver-with-mailcow/
 https://www.reddit.com/r/archlinux/comments/9wrpsj/recommendations_for_background_imap_sync/
 
 https://isync.sourceforge.io/
+
+https://imapsync.lamiral.info/
