@@ -11,3 +11,5 @@ https://www.reddit.com/r/archlinux/comments/9wrpsj/recommendations_for_backgroun
 https://isync.sourceforge.io/
 
 https://imapsync.lamiral.info/
+
+https://kevin.deldycke.com/2012/gmail-backup-mbsync
