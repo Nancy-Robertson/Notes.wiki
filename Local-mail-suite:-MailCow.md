@@ -20,3 +20,5 @@ Cookbook and review of Mailcow:
 https://brianroyce.com/mailcow-is-awesome-especially-the-dockerized-install/
 
 spam management with mailcow on a live domain: https://blog.slowb.ro/mailcow-email-migration-from-postfix-dovecot-spamassassin/
+
+system unresponsive out om Mem: https://github.com/mailcow/mailcow-dockerized/issues/4034
