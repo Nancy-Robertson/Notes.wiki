@@ -24,3 +24,5 @@ spam management with mailcow on a live domain: https://blog.slowb.ro/mailcow-ema
 system unresponsive out om Mem: https://github.com/mailcow/mailcow-dockerized/issues/4034
 
 Monitoring: https://grafana.com/docs/grafana-cloud/send-data/metrics/metrics-prometheus/prometheus-config-examples/docker-compose-linux/
+
+Moving docker volumes to extra drive : https://stackoverflow.com/questions/59345566/move-docker-volume-to-different-partition
